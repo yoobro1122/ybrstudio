@@ -6,7 +6,8 @@ import { NextResponse } from 'next/server';
 // 점검 화면은 Supabase를 전혀 쓰지 않아서, DB·저장소가 멈춰 있어도 떠요.
 // 관리자 화면(/admin)은 점검 중에도 열려요.
 
-const ON = process.env.MAINTENANCE_MODE === 'on';
+// 이 버전은 파일을 올리기만 하면 바로 점검 화면이 떠요. 끝내려면 이 파일을 지우세요.
+const ON = true;
 const MESSAGE = process.env.MAINTENANCE_MESSAGE || '더 쾌적한 홈페이지를 위해 잠시 손보고 있어요.\n곧 다시 열게요.';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
