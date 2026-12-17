@@ -34,7 +34,7 @@ export default function TermsPage() {
       <header className="privacy-header">
         <p className="kind">유브로스 · YOOBROS</p>
         <h1>서비스 이용약관</h1>
-        <p className="muted small">시행일: <time dateTime="2026-11-06">2026년 11월 6일</time></p>
+        <p className="muted small">시행일: <time dateTime="2026-12-17">2026년 12월 17일</time></p>
         <p className="lead">유브로스의 게임·앱과 웹사이트를 안전하고 즐겁게 이용하기 위한 조건과 이용자의 권리를 안내합니다.</p>
       </header>
       <nav className="privacy-toc" aria-label="서비스 이용약관 목차">
@@ -51,7 +51,7 @@ export default function TermsPage() {
       </TermsSection>
       <TermsSection index={2}>
         <p>운영자는 게임 플레이, 지원되는 대전 기능, 게임 정보 제공, 문의 접수 등 서비스에 표시된 기능을 제공합니다. 기능과 이용 환경은 서비스·기기·운영체제·버전에 따라 다를 수 있습니다.</p>
-        <p>렛츠콕! 배드민턴에는 광고와 인앱 결제가 없습니다. 다른 게임·앱의 가격과 유료 기능은 해당 서비스 및 판매처의 안내를 따릅니다. 유료 서비스를 도입할 경우 가격, 결제 조건, 청약철회·환불 등 필요한 사항을 사전에 안내하고 별도의 동의가 필요한 절차를 진행합니다.</p>
+        <p>렛츠콕! 배드민턴은 광고를 표시하며, Google Play 인앱 결제로 광고 제거 상품을 구매할 수 있습니다. 서버가 구매를 확인하면 광고 제거와 무제한 플레이가 적용됩니다. 가격, 결제 조건, 청약철회·환불 등은 Google Play 및 상품 구매 화면의 안내를 따릅니다. 다른 게임·앱의 가격과 유료 기능은 해당 서비스 및 판매처의 안내를 따릅니다.</p>
         <p>인터넷 대전에는 인터넷 연결이, 같은 Wi-Fi 대전에는 지원되는 로컬 네트워크 환경이 필요합니다. 이용자의 통신요금은 통신사와의 계약에 따릅니다. 매칭과 연결 품질은 접속 인원, 네트워크 상태 및 외부 서비스 상태에 따라 달라질 수 있습니다.</p>
       </TermsSection>
       <TermsSection index={3}>
