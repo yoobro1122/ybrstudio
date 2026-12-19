@@ -55,7 +55,7 @@ const HTML = `<!doctype html>
 export function middleware(request) {
   // 앱에서 연결하는 방침·삭제 안내는 점검 중에도 공개합니다.
   const pathname = request.nextUrl.pathname.replace(/\/+$/, '') || '/';
-  if (['/privacy', '/delete-account', '/terms'].includes(pathname)) return NextResponse.next();
+  if (['/privacy', '/privacy/cursor-survivor', '/delete-account', '/terms'].includes(pathname)) return NextResponse.next();
   if (!ON) return NextResponse.next();
   // 503 + Retry-After: 검색엔진에 "잠시 점검 중"이라고 알려서 검색 순위에 영향이 없게 해요.
   return new Response(HTML, {
