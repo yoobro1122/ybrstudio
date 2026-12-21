@@ -56,3 +56,5 @@ Vercel > 프로젝트 > Settings > Domains 에서 구입한 도메인 추가 후
 - v11: 관리자 > 사이트 설정에 파비콘 변경, 관리자 > 도메인 탭(Vercel API로 도메인 추가·DNS 값 안내·확인·대표 주소 지정). 도메인 기능은 환경변수 VERCEL_API_TOKEN, VERCEL_PROJECT_ID(팀이면 VERCEL_TEAM_ID) 필요. DB 작업 없음.
 - v12: 사이트맵 1시간마다 갱신, RSS에 블로그 글+새 게임 소식을 날짜순 최신 20개로 묶음, 블로그 글별 'RSS에 포함' 선택. 이미 DB를 만든 경우 supabase/migration-7-rss.sql을 한 번 실행하세요.
 - v13: 메인 상단 업데이트 로그 롤링(개발 일지 기반, 일지별 표시 선택, 사이트 설정에서 켜기/끄기), 게임 비공개 전환. 이미 DB를 만든 경우 supabase/migration-8-private-ticker.sql을 한 번 실행하세요.
+- v14: 이미지 업로드 시 자동 줄이기(용도별 크기·WebP), 관리자 > 사이트 설정 하단 '이미지 최적화'(기존 이미지 일괄 줄이기·쓰지 않는 파일 정리). supabase/migration-9-storage-admin.sql을 한 번 실행하세요.
+- v15: 점검 모드. Vercel 환경변수 MAINTENANCE_MODE=on 후 다시 배포하면 모든 페이지에 점검 화면(503). 문구는 MAINTENANCE_MESSAGE로 변경 가능. /admin은 점검 중에도 열림.

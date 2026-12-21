@@ -68,7 +68,7 @@ function PostForm({ sb, initial, onDone }) {
     setBusy(true); setError('');
     try {
       const urls = [];
-      for (const f of files) urls.push(await uploadImage(sb, f));
+      for (const f of files) urls.push(await uploadImage(sb, f, 'photo'));
       insertAtCursor(urls.map((u) => `![](${u})`));
     } catch { setError('사진을 올리지 못했어요.'); }
     setBusy(false);
@@ -80,7 +80,7 @@ function PostForm({ sb, initial, onDone }) {
     setBusy(true);
     try {
       const urls = [];
-      for (const f of files) urls.push(await uploadImage(sb, f));
+      for (const f of files) urls.push(await uploadImage(sb, f, 'photo'));
       setP((prev) => ({ ...prev, images: [...(prev.images || []), ...urls] }));
     } catch { setError('사진을 올리지 못했어요.'); }
     setBusy(false);

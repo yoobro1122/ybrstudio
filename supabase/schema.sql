@@ -347,3 +347,8 @@ end $$;
 
 -- 3) 개발 일지별 "메인 업데이트 로그에 표시" (기본: 표시)
 alter table public.game_updates add column if not exists show_in_ticker boolean not null default true;
+
+-- 저장소 관리자 읽기
+drop policy if exists "images admin select" on storage.objects;
+create policy "images admin select" on storage.objects for select to authenticated
+  using (bucket_id = 'images' and public.is_admin());

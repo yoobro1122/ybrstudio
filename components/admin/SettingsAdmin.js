@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { mergeSettings, contrast, LIMITS } from '@/lib/settings-shared';
 import { LogoMark } from '@/components/Logo';
 import { uploadImage } from './upload';
+import ImageOptimizer from './ImageOptimizer';
 
 const PRESETS = [
   { label: '기본', bg: '#FFFFFF', ink: '#1C1C1F', point: '#F2613F' },
@@ -38,7 +39,8 @@ export default function SettingsAdmin({ sb }) {
     if (!file) return;
     setBusy(true); setError('');
     try {
-      const url = await uploadImage(sb, file);
+      const kind = key === 'faviconUrl' ? 'icon' : key === 'ogImageUrl' ? 'og' : 'logo';
+      const url = await uploadImage(sb, file, kind);
       setS((prev) => ({ ...prev, [key]: url, ...(key === 'headerLogoUrl' ? { headerLogoMode: 'image' } : {}), ...(key === 'footerLogoUrl' ? { footerLogoMode: 'image' } : {}) }));
     } catch { setError('이미지를 올리지 못했어요.'); }
     setBusy(false);
@@ -250,6 +252,8 @@ export default function SettingsAdmin({ sb }) {
           <button type="button" className="btn" disabled={busy} onClick={save}>{busy ? '저장 중…' : '설정 저장'}</button>
           <button type="button" className="btn btn-ghost" onClick={reset}>기본값으로</button>
         </div>
+
+        <ImageOptimizer sb={sb} />
       </div>
 
       <div className="settings-preview">

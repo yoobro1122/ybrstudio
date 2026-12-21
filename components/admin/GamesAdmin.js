@@ -71,7 +71,7 @@ function GameForm({ sb, initial, onDone }) {
     const file = e.target.files?.[0];
     if (!file) return;
     setBusy(true);
-    try { setG({ ...g, cover_url: await uploadImage(sb, file) }); }
+    try { setG({ ...g, cover_url: await uploadImage(sb, file, 'cover') }); }
     catch { setError('이미지를 올리지 못했어요.'); }
     setBusy(false);
   }

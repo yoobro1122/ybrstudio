@@ -512,3 +512,13 @@ code { font-size: .92em; background: var(--board); padding: 1px 5px; border-radi
   .ticker-text { font-size: 14px; }
   .ticker-count, .ticker-nav button:first-child { display: none; }
 }
+
+/* 이미지 최적화 */
+.optimizer { border-top: 1.5px solid var(--line); padding-top: 28px; display: grid; gap: 12px; }
+.optimizer h2 { font-size: 18px; margin: 0; }
+.opt-box { border: 1.5px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 10px; }
+.opt-box p { margin: 0; }
+.opt-list { list-style: none; padding: 0; margin: 0; font-size: 14px; }
+.opt-list li { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.opt-list li span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.opt-log { max-height: 220px; overflow: auto; padding-left: 20px; margin: 0; font-variant-numeric: tabular-nums; }
